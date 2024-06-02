@@ -30,4 +30,8 @@ If we talk about revsering a string, we can think of many possible solutions lik
 2.
 ![image](https://github.com/BilalSubhani/Reverse_String-LeetCode/assets/139504369/fee6f953-ce65-4a4b-8e89-d69d0c764c37)
 
+### Run time:
+
+![image](https://github.com/BilalSubhani/Reverse_String-LeetCode/assets/139504369/3e4c2916-0a64-4b39-9fa5-8380409cdd4c)
+
 (https://en.wikipedia.org/wiki/ASCII#Printable_characters).
